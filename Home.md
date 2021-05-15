@@ -2,11 +2,10 @@
 
 ## Forward
 
-I guess it goes without saying that within these few pieces of art and literature, one is to find the same grace within a good shave after a drunken shower, saying “hello” to an old teacher in the high school parking lot, or watching an adolescent love dripping with nostalgia climb through the same windows of the art history classroom you once did when you were rooted within the context of your small, Illinois town.
-Never the mind of the deeper meaning, nor the illusion that poets, writers, or persuader with words can throw into a genuine audience. These words are for you. Exactly every single one. You know they are for you, and you only, and hopefully throughout the course of this specific, articulate, lazy, sun dried stanza forming nuclear Holocaust of mementoes do you too, the reader, find sustainability within.
-By the time you’re done, I advise a good Aperol spritzer, and a fine, warm shower. The glow of this over accentuated, locally sourced word extravaganza needs no other wash besides anything such as that. I apologize to, and I do also thank, everyone involved within these pages. I couldn’t have done it without you. All the best, and many more years,
-
-- William R. Lipchik
+> I guess it goes without saying that within these few pieces of art and literature, one is to find the same grace within a good shave after a drunken shower, saying “hello” to an old teacher in the high school parking lot, or watching an adolescent love dripping with nostalgia climb through the same windows of the art history classroom you once did when you were rooted within the context of your small, Illinois town.
+> Never the mind of the deeper meaning, nor the illusion that poets, writers, or persuader with words can throw into a genuine audience. These words are for you. Exactly every single one. You know they are for you, and you only, and hopefully throughout the course of this specific, articulate, lazy, sun dried stanza forming nuclear Holocaust of mementoes do you too, the reader, find sustainability within.
+> By the time you’re done, I advise a good Aperol spritzer, and a fine, warm shower. The glow of this over accentuated, locally sourced word extravaganza needs no other wash besides anything such as that. I apologize to, and I do also thank, everyone involved within these pages. I couldn’t have done it without you. All the best, and many more years,
+> ~ William R. Lipchik
 
 ---
 
