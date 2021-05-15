@@ -63,7 +63,11 @@ I felt weird after, but
 <br>Above some, but below most others.
 <br>I am but a man and myself.
 
-![Curse of the Contemporary]()
+[[https://github.com/chazkiker2/footnotes/blob/main/src/static/image001.jpg|alt=curse-of-the-contemporary]]
+
+![Curse of the Contemporary](https://github.com/chazkiker2/footnotes/blob/main/src/static/image001.jpg)
+
+![Curse of the Contemporary](https://github.com/chazkiker2/footnotes/blob/9878ba45bda4b3eef882ffef97eed4d1f45177a8/src/static/image001.jpg)
 
 “Curse of the Contemporary”
 
