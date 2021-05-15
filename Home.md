@@ -4,6 +4,7 @@
 
 - [footnotes](#footnotes)
   - [Table of Contents](#table-of-contents)
+  - [Note to Reader](#note-to-reader)
   - [Forward](#forward)
   - [Dedication](#dedication)
   - [SMALL POIM](#small-poim)
@@ -21,14 +22,18 @@
     - [III](#iii)
     - [IV](#iv)
   - [EULOGY (RECYCLED IN IV. PARTS)](#eulogy-recycled-in-iv-parts)
-    - [I](#i-1)
-      - [Re: E](#re-e)
-    - [II](#ii-1)
-      - [Re: John Jr.](#re-john-jr)
-    - [III](#iii-1)
-      - [Re: B](#re-b)
-    - [IV](#iv-1)
-      - [Re: Everyone I’ve ever loved](#re-everyone-ive-ever-loved)
+    - [I | RE: E](#i--re-e)
+    - [II | RE: John Jr](#ii--re-john-jr)
+    - [III | RE: B](#iii--re-b)
+    - [IV | RE: Everyone I’ve ever loved](#iv--re-everyone-ive-ever-loved)
+
+## Note to Reader
+
+The following content is taken from [William R. Lipchik's *Footnotes*](https://www.amazon.com/Footnotes-William-R-Lipchik/dp/B094VR58P5), a collection of poems & illustrations from the author's past memories that both twinge at the heart and make you laugh.
+
+Purchase the physical copy here: [Buy on Amazon](https://www.amazon.com/Footnotes-William-R-Lipchik/dp/B094VR58P5)
+
+Each song in [this playlist](https://open.spotify.com/playlist/0lBOYcqAQTBs0Mu4L6Cq3n?si=NYDyEmt4SQKW7wX3f7k9JA) corresponds to each title, if you'd like to listen along as you progress.
 
 ## Forward
 
@@ -433,6 +438,16 @@ As your spirit sinks in the last cloud
 That floats beside my favorite building\
 Reflecting God’s light unto the world.
 
+<!-- markdownlint-disable MD033 -->
+<figure class="image">
+  <img
+    src="https://github.com/chazkiker2/footnotes/blob/main/src/static/image009.jpg?raw=true"
+    alt="Untitled."
+  />
+  <!-- <figcaption>"White Carpets Stain"</figcaption> -->
+</figure>
+<!-- markdownlint-enable MD033 -->
+
 ## SMALL POIMS
 
 ### I
@@ -444,7 +459,8 @@ Onto whatever I could find, Unconsciously,
 Just so that I Had something to hold onto\
 And explore. Are we really that far off\
 As we were? The hallway is still on fire\
-But there’s nothing we’ve really done about it.
+But there’s nothing we’ve really done about\
+it.
 
 ### II
 
@@ -463,37 +479,45 @@ Their willingness to stay together.
 Passionately, I get stoned with strangers\
 On 16th avenue just for helluv it.\
 And amongst all the Christian studios\
-I breeze past and smell latkes in-between buildings
+I breeze past and smell latkes in-between\
+buildings
 
 In refuge, we seek our own traditions\
 In the dark amongst the many others.\
-But outwardly, we are all fathers with our daughters\
-And they harass drunk teenagers with their trikes.
+But outwardly, we are all fathers with our\
+daughters
 
+And they harass drunk teenagers with their\
+trikes.
 
 ### IV
 
-I will stand in your hallway and make believe\
+I will stand in your hallway and make\
+believe\
 Friendship with you and your house pets,\
-Only when my days are numbered, and catalogued\
-By the cups of tea, I drink halfway till it’s cold.
+Only when my days are numbered, and\
+catalogued\
+By the cups of tea, I drink halfway till it’s\
+cold.
 
-My bare feet will stick to your shag carpet, and\
+My bare feet will stick to your shag carpet,\
+and\
 you will remember; you will hear me\
-haunt your house: “I’m going to give you good memories\
+haunt your house: *“I’m going to give you\
+good memories\
 and die on you,
 
-Just for the sake of easing my death onto others.”
+Just for the sake of easing my death onto\
+others.”*
 
 ## EULOGY (RECYCLED IN IV. PARTS)
 
-### I
-
-#### Re: E
+### I | RE: E
 
 It’s strange! I can hear your voice whenever\
 I come to think of you, or when I’m in New York,\
-or at least thinking about it. It was just last year I was there,\
+or at least thinking about it. It was just last year I was\
+there,\
 but you weren’t yet.
 
 And now that you are there and I’m not,\
@@ -502,14 +526,17 @@ At the right time.
 
 Nonetheless, we will find ourselves in that city someday\
 I’m sure of it! We will be laughing, walking,\
-Squawking like pigeons talking of our own rats in our own sewers.\
+Squawking like pigeons talking of our own rats in our\
+own sewers.\
 We will be royalty, laughing louder;
 
-Howling more than the others that surround the busy streets.
+Howling more than the others that surround the busy\
+streets.
 
 We may pass the Brooklyn bridge and lookout,\
 Far into the water and see our 14-year-old reflections.\
-We will laugh at my bowties and slicked back hairspray helmets\
+We will laugh at my bowties and slicked back hairspray\
+helmets\
 I used to put on before school.
 
 We can cry at the times we cried together!\
@@ -518,12 +545,15 @@ Just who we were!
 
 We can love at the times we loved each other!\
 So many -maybe never enough times we did,\
-but it was just who we were. We will hold hands when I walk you back\
-To your apartment, but maybe some Gin on the way over?
+but it was just who we were. We will hold hands when I\
+walk you back\
+To your apartment, but maybe some Gin on the way\
+over?
 
 I can come up and meet your cats!
 
-Oh, the pears are ripe? Let me have some. The Newest issue?\
+Oh, the pears are ripe? Let me have some. The Newest\
+issue?\
 Let me read it. An old recipe? It’s worth a shot.\
 Before long it’s dusk and I have to let go.\
 Have we been holding hands the whole time?
@@ -533,20 +563,21 @@ times, I’ll stumble down the gutters\
 And kick the leaves.
 
 I wanted another 45-minute goodbye.\
-It’s hard to let go of these imaginary visits and real memories of you.\
+It’s hard to let go of these imaginary visits and real\
+memories of you.\
 The balcony I imagine hanging over the street\
 Carries you and your cat, perched on a white couch.
 
 *“Until next time! Bring your own Gin!”*
 
-### II
-
-#### Re: John Jr.
+### II | RE: John Jr
 
 These boxing lessons in the kitchen coup\
 Reminds me of a brother I still have\
-Yet don’t remember. Especially when it comes to fair fights\
-And life lessons. (Other than saying school is for suckers)
+Yet don’t remember. Especially when it comes to fair\
+fights\
+And life lessons. (Other than saying school is for\
+suckers)
 
 To you, I must be what you are to my father.\
 Aunty, your mother cooks up\
@@ -563,67 +594,74 @@ push back first, and will cut me before I even know
 I have a shot in the first place.
 
 “Hey kid, with that hit you’re bound to knock\
-Someone out.” Who says I haven’t already?\
+Someone out.” *Who says I haven’t already?*\
 We both swallowed that lie, and ate hot sandwiches,\
-Then drank a few and rapped to each other about new television.
+Then drank a few and rapped to each other about new\
+television.
 
-### III
+### III | RE: B
 
-#### Re: B
-
-I put all my energy and focus into finding romantic connections
-and pursuing them at my own cost, according to Hannah.
-But over the Hillside cemeteries,
+I put all my energy and focus into finding romantic\
+connections
+and pursuing them at my own cost, according to Hannah.\
+But over the Hillside cemeteries,\
 Quakes happened back and forth.
 
-You grabbed my chest and sank me down to talk:
-“No one’s gonna put up with your shit
-when no one knows your name”.
-I just want a girlfriend that can eat Chinese food.
+You grabbed my chest and sank me down to talk:\
+“No one’s gonna put up with your shit\
+when no one knows your name”.\
+*I just want a girlfriend that can eat Chinese food.*
 
-Crab Rangoon, Order of egg rolls
-Pork fried rice, vegetable Egg foo young
-Beef lo main. We watch Vietnam Documentaries,
+Crab Rangoon, Order of egg rolls\
+Pork fried rice, vegetable Egg foo young\
+Beef lo main. We watch Vietnam Documentaries,\
 And I say I want one myself.
 
-“Documentaries make me question
-my own mortality”
+*“Documentaries make me question\
+my own mortality”*
 
 Where’s mine and how do I get one?
 
-“Leave it alone for now,
-It comes only when least expected.”
+*“Leave it alone for now,\
+It comes only when least expected.”*
 
-### IV
+### IV | RE: Everyone I’ve ever loved
 
-#### Re: Everyone I’ve ever loved
-
-At last, beyond my command, my heart reached out
-And you willfully placed it back. Not only did you hit the mark
-Not only did you satisfy, but you added what was needed
+At last, beyond my command, my heart reached out\
+And you willfully placed it back. Not only did you hit\
+the mark
+Not only did you satisfy, but you added what was\
+needed\
 And parted what was wanted.
 
-Our rosy cheeks, plump and dimpled, with nose nipped
-from Milwaukee air, shine against the leaves that brown around
-As we converse and kick them in gutters;
+Our rosy cheeks, plump and dimpled, with nose nipped\
+from Milwaukee air, shine against the leaves that brown\
+around\
+As we converse and kick them in gutters;\
 We warm up under lamp posts.
 
-Will you get mad at me when I wash out the coffee grounds
-in the sink, and you complain that you just cleaned it?
-Will you come home from work and I had to cook dinner
+Will you get mad at me when I wash out the coffee\
+grounds\
+in the sink, and you complain that you just cleaned it?\
+Will you come home from work and I had to cook\
+dinner\
 instead of you?
 
-Will we have parties with our college friends and
-talk, drink, smoke, take pictures and age like all family members
-do in photo albums? We’ll we be sitting six feet across each other
+Will we have parties with our college friends and\
+talk, drink, smoke, take pictures and age like all family\
+members\
+do in photo albums? We’ll we be sitting six feet across\
+each other\
 Toes almost touching, reading our paper magazines.
 
-Do I feel proud to call you my wife? My spouse?
-No, not just a lover anymore, but someone who can fall asleep
-on my shoulder when we take the subway home
-From the market and the steam from the homemade pasta tickles my nose.
+Do I feel proud to call you my wife? My spouse?\
+No, not just a lover anymore, but someone who can fall\
+asleep\
+on my shoulder when we take the subway home\
+From the market and the steam from the homemade\
+pasta tickles my nose.
 
-Let the dog back in, it’s cold. Try this. Too cheesy?
-Set the table. I’ll reply yes without hesitation
-Knowing I can cook supper for two or four
+Let the dog back in, it’s cold. Try this. Too cheesy?\
+*Set the table.* I’ll reply yes without hesitation\
+Knowing I can cook supper for two or four\
 Or how many. Just happy I can do it all for you.
