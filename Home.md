@@ -1,13 +1,36 @@
 # footnotes
 
+## Table of Contents
+
+- [footnotes](#footnotes)
+  - [Table of Contents](#table-of-contents)
+  - [Forward](#forward)
+  - [SMALL POIM](#small-poim)
+  - [RADIO POIM](#radio-poim)
+  - [LAURENS POIM](#laurens-poim)
+  - [LOVE POIM](#love-poim)
+  - [PRAYER POIM](#prayer-poim)
+  - [MARY POIM](#mary-poim)
+  - [MILWAUKEE POIM (VOL. I)](#milwaukee-poim-vol-i)
+  - [RED GOLD POIM (VOL. II)](#red-gold-poim-vol-ii)
+  - [NATES POIM](#nates-poim)
+  - [SMALL POIMS](#small-poims)
+    - [I.](#i)
+    - [II.](#ii)
+    - [III.](#iii)
+  - [EULOGY (RECYCLED IN IV. PARTS)](#eulogy-recycled-in-iv-parts)
+    - [I.](#i-1)
+    - [II.](#ii-1)
+    - [III.](#iii-1)
+    - [IV.](#iv)
+
 ## Forward
 
 > I guess it goes without saying that within these few pieces of art and literature, one is to find the same grace within a good shave after a drunken shower, saying “hello” to an old teacher in the high school parking lot, or watching an adolescent love dripping with nostalgia climb through the same windows of the art history classroom you once did when you were rooted within the context of your small, Illinois town.
 > Never the mind of the deeper meaning, nor the illusion that poets, writers, or persuader with words can throw into a genuine audience. These words are for you. Exactly every single one. You know they are for you, and you only, and hopefully throughout the course of this specific, articulate, lazy, sun dried stanza forming nuclear Holocaust of mementoes do you too, the reader, find sustainability within.
 > By the time you’re done, I advise a good Aperol spritzer, and a fine, warm shower. The glow of this over accentuated, locally sourced word extravaganza needs no other wash besides anything such as that. I apologize to, and I do also thank, everyone involved within these pages. I couldn’t have done it without you. All the best, and many more years,
+>
 > ~ William R. Lipchik
-
----
 
 For Grace
 
@@ -16,35 +39,33 @@ For Grace
 ## SMALL POIM
 
 Sometimes I make certain phrases
-That contradict my previous thoughts.
-I am a walking ball
-Of twine, emitted to the state hospital for unnerving
-Self-satisfactory unwinding.
-I am the greatest mind
-Of my generation but no
-One seems to know it yet.
+<br>That contradict my previous thoughts.
+<br>I am a walking ball
+<br>Of twine, emitted to the state hospital for unnerving
+<br>Self-satisfactory unwinding.
+<br>I am the greatest mind
+<br>Of my generation but no
+<br>One seems to know it yet.
 
 Maybe someone will say
-It in a documentary, or
-Late Night with Johnny Carson.
-I miss Johnny Carson
-I watch him every night
-Whilst I listen to Burl Ives
-And smoke the same cigarettes that
-The Gas station attendant told me her
-Grandpa smokes.
+<br>It in a documentary, or
+<br>Late Night with Johnny Carson.
+<br>I miss Johnny Carson
+<br>I watch him every night
+<br>Whilst I listen to Burl Ives
+<br>And smoke the same cigarettes that
+<br>The Gas station attendant told me her
+<br>Grandpa smokes.
 
 I felt weird after, but
-She meant it in good taste.
-I still remain the same,
-Above some, but below most others.
-I am but a man and myself.
+<br>She meant it in good taste.
+<br>I still remain the same,
+<br>Above some, but below most others.
+<br>I am but a man and myself.
 
 ![Curse of the Contemporary]()
 
 “Curse of the Contemporary”
-
----
 
 ## RADIO POIM
 
@@ -74,54 +95,41 @@ hides.”*
 
 <sup>1</sup>
 I fell asleep in an office, watching a man lose his job and
-frantically edit final ads at his radio station.
-I met the man who bought their company for dinner
-That very night. He tipped the waiter a 20
-He had air dropped a microphone during his speech
-At the seminar the day before.
+<br>frantically edit final ads at his radio station.
+<br>I met the man who bought their company for dinner
+<br>That very night. He tipped the waiter a 20
+<br>He had air dropped a microphone during his speech
+<br>At the seminar the day before.
 
 ![I’m Confessin’ (That I Love You)]()
 
 “I’m Confessin’ (That I Love You)”
 
----
-
 ## LAURENS POIM
 
 Whoever lets the feather That fly’s by
-
-Be a symbol of what it really means
-
-(Literally connection, power and freedom)
-
-Are truly not. For it to be true,
-
-There would be no symbol
-
-No attribute to one’s life, but only
-
-No such form at all. It would just *be*.
+<br>Be a symbol of what it really means
+<br>(Literally connection, power and freedom)
+<br>Are truly not. For it to be true,
+<br>There would be no symbol
+<br>No attribute to one’s life, but only
+<br>No such form at all. It would just *be*.
 
 . . .
 
 I watched you vomit up the ice cream
-
-Back into its cup. you told me it was okay,
-
-And I understood, but yelled at you for
-
-Your damn political discretions.
-
-I called you an insensitive hypocrite.
-
+<br>Back into its cup. you told me it was okay,
+<br>And I understood, but yelled at you for
+<br>Your damn political discretions.
+<br>I called you an insensitive hypocrite.
 
 By the time it was over
-<br/>What you had finished had already come back up.
-<br/>After, I finally understood how precious being alone is
-<br/>And how it’s better after long connection
-<br/>To sit and digest it, rather than always have
-<br/>The constant loom ahead that not
-<br/>one person was there in the first place.
+<br>What you had finished had already come back up.
+<br>After, I finally understood how precious being alone is
+<br>And how it’s better after long connection
+<br>To sit and digest it, rather than always have
+<br>The constant loom ahead that not
+<br>one person was there in the first place.
 
 ![Is this Wall Street Journal Online?]()
 
@@ -130,82 +138,74 @@ By the time it was over
 ## LOVE POIM
 
 I took your laugh, and everything else I love about you.
-<br/>I noticed it last night, that my skin stretched a bit differently
-<br/>In the wake of comfortability. The wide gap between your lips,
-<br/>Is almost a surprise, but I make your back pulsate with a silent laugh.<sup>1</sup>
+<br>I noticed it last night, that my skin stretched a bit differently
+<br>In the wake of comfortability. The wide gap between your lips,
+<br>Is almost a surprise, but I make your back pulsate with a silent laugh.<sup>1</sup>
 
 No sound comes out, but the body language says it all.
 
 I hope to God, I don’t take your smile-
-<br/>Trademark it and sue me; teach me a lesson, like I want you to.
-<br/>Tell me you don’t want me to turn out like you,
-<br/>It’ll just make me want to more.
+<br>Trademark it and sue me; teach me a lesson, like I want you to.
+<br>Tell me you don’t want me to turn out like you,
+<br>It’ll just make me want to more.
 
 I heard you sing one night, I hadn’t before.
-<br/>It wasn’t very good, but isn’t that what’s love supposed to be about?
-<br/>I imagine grabbing your hips from a backseat of some car,
-<br/>And fill in the skin missing around your ribs. We Mold.<sup>2</sup>
+<br>It wasn’t very good, but isn’t that what’s love supposed to be about?
+<br>I imagine grabbing your hips from a backseat of some car,
+<br>And fill in the skin missing around your ribs. We Mold.<sup>2</sup>
 
 I couldn’t look at you. I was caved in by another’s leg.
-<br/>But I grew balls and did. You weren’t looking.
-
----
-
-<sup>1</sup>
-Half empty, I remember how we laid
-<br/>In your bunk bed blowing smoke between our lips, almost kissing.
-
-<sup>2</sup>
-Half full, I am dissapointed,
-But overall, fully aware you were never
-Going to come back to Tennessee.
-I guess we'll always have that time
-I pissed behind your garage because your
-Mom wouldn't let me go in the house.
+<br>But I grew balls and did. You weren’t looking.
 
 Figured.<sup>3</sup>
 
 ---
 
+<sup>1</sup>
+Half empty, I remember how we laid
+<br>In your bunk bed blowing smoke between our lips, almost kissing.
+
+<sup>2</sup>
+Half full, I am dissapointed,
+<br>But overall, fully aware you were never
+<br>Going to come back to Tennessee.
+<br>I guess we'll always have that time
+<br>I pissed behind your garage because your
+<br>Mom wouldn't let me go in the house.
+
 <sup>3</sup>
 Damn.
 
-
-
-
-
-Figured.3
-
-![img]()
+![Roots In Romanticism]()
 
 “Roots In Romanticism”
 
 ## PRAYER POIM
 
 I always return to you on accident.
-It may be a happy one, but nonetheless
-I am forgetful.
-You come creeping in
-With quiet reservation, sitting on the leather
-Couch. I can hear you grunt as you sit.
+<br>It may be a happy one, but nonetheless
+<br>I am forgetful.
+<br>You come creeping in
+<br>With quiet reservation, sitting on the leather
+<br>Couch. I can hear you grunt as you sit.
 
 Old man
 
 There are drunk youths on the
-Slimy rocks of olde swimming holes,
-New faces, and bold.
-I believe I am owed a rebirth.
-& to you, I offer a cleanse
-& a good brush of the teeth.
+<br>Slimy rocks of olde swimming holes,
+<br>New faces, and bold.
+<br>I believe I am owed a rebirth.
+<br>& to you, I offer a cleanse
+<br>& a good brush of the teeth.
 
 I am always myself
-Regardless of past and present.
-I am a sheep in a wolf’s clothes, automatically.
-I’ll hoof you, for I’m a virgin victim
-Of every atrocity ever.
-Yet, I wonder if I’ve ever learned anything?
+<br>Regardless of past and present.
+<br>I am a sheep in a wolf’s clothes, automatically.
+<br>I’ll hoof you, for I’m a virgin victim
+<br>Of every atrocity ever.
+<br>Yet, I wonder if I’ve ever learned anything?
 
-![img]()
+![Super Villain (Intro)]()
 
 “Super Villain (Intro)”
 
